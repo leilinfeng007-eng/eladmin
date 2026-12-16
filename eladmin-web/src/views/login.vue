@@ -128,7 +128,7 @@
           <span>ELADMIN</span>
         </div>
         <div class="login-header">
-          <h2 class="login-title">欢迎登录</h2>
+          <h2 class="login-title">欢迎登录・ELADMIN</h2>
           <p class="login-subtitle">请输入账号与验证码以进入管理控制台</p>
         </div>
 
